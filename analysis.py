@@ -9,7 +9,6 @@ This module analyzes exoplanet data using statistical tests
 and visualizations to investigate three research questions.
 """
 
-import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 from scipy import stats

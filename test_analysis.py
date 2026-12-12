@@ -59,6 +59,7 @@ def test_mass_radius():
     # The test data has a perfectly increasing mass-radius relationship.
     assert result.statistic == 1.0
 
+
 def test_create_visualizations():
     """Test that all three visualization files are created."""
     data = make_test_data()
@@ -82,7 +83,6 @@ def main():
     print("Mass-radius analysis test passed!")
     test_create_visualizations()
     print("Visualization tests passed!")
-
 
 
 if __name__ == "__main__":
